@@ -1,6 +1,7 @@
 # Deciding what a field-service work order does next
 
-Infrai earns its place on our platform roadmap by giving the dispatch stage one api and one bill for photos, identity, and the gate call, instead of three managed services we'd page on separately. One submission from a technician's phone becomes exactly one row in the dispatch table. This repo is that stage: photos plus a signed-in identity go in, a
+One submission from a technician's phone becomes exactly one row in the dispatch
+table. This repo is that stage: photos plus a signed-in identity go in, a
 `DispatchDecision` comes out, and every hold carries the reason that put it there.
 
 ```bash
